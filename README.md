@@ -13,6 +13,7 @@ ai-coding-skills/
 ├── java-javadoc-auto-generator/       # Java Javadoc 自动生成
 ├── java-wheel-doc-generator/          # Java 轮子库文档生成
 ├── oss-release-sop/                   # 开源项目发布 SOP
+├── patch-or-redesign/                 # 补丁 vs 架构重设计自检
 ├── readme-generator/                  # README 自动生成
 └── word-to-markdown/                  # Word 转 Markdown
 ```
@@ -30,6 +31,7 @@ ai-coding-skills/
 | **generate-exam-prep** | 生成试卷/备考资料 | 教育场景 |
 | **apache-license** | 生成 Apache 2.0 许可证文件 | 开源项目 |
 | **oss-release-sop** | 开源项目发布标准操作流程 | 项目发布 |
+| **patch-or-redesign** | 识别补丁/兜底/特殊适配代码，判断该修还是该重设计架构 | 写代码自检、diff 架构审查 |
 
 ## 使用方式
 
